@@ -1,0 +1,92 @@
+<html>
+<head>
+     <title>EJERCICIO 1 - ANIMACIONES</title>
+     <style>
+
+        body{
+            text-align: center; 
+        }
+
+        h1{
+            font-family: "century gothic";
+            color: rgba(0, 0, 0, 0);
+            text-align: center;
+
+            animation-name: titulo;
+            animation-duration: 3s;
+            animation-fill-mode: forwards;
+        }
+
+        @keyframes titulo{
+            from{
+                color: rgba(0, 0, 0, 0);
+            }
+            to{
+                color: rgba(0, 0, 0, 1);
+            }
+        }
+
+        p{
+            text-align: center;
+            font-family: "century gothic";
+            font-weight: bold;
+            color: rgba(0,0,0,0);
+
+            animation-name: texto;
+            animation-duration: 3s;
+            animation-delay: 3s;
+            animation-fill-mode: forwards;
+        }
+
+        @keyframes texto{
+            from{
+                color: rgba(0,0,0,0);
+            }
+            to{
+                color: rgba(0,0,0,1);
+            }
+        }
+
+        img{
+            height: 200px;
+            display: inline-block; 
+            margin: 10px;          
+            opacity: 0;
+
+            animation: imagen 3s 6s forwards;
+        }
+
+        @keyframes imagen{
+            from{
+                opacity: 0;
+            }
+            to{
+                opacity: 1;
+            }
+        }
+
+     </style>
+</head>
+
+<body>
+
+   <h1>MANUEL SEOANE CORRALES</h1>
+
+   <p>
+   Manuel Seoane Corrales fue un destacado político y periodista peruano, conocido por 
+   su papel en la formación del Partido Aprista Peruano y su labor como periodista. 
+   Nació el 1 de noviembre de 1900 en Chorrillos y falleció el 10 de septiembre de 1963 
+   en Washington D. C. Seoane Corrales fue un miembro fundador del Partido Aprista Peruano 
+   y el líder que más popularidad logró después de Haya de la Torre. Fundador y primer 
+   director de La Tribuna, su órgano de prensa, fue desterrado y perseguido por sus 
+   compañeros apristas. Seoane Corrales fue candidato a la primera vicepresidencia de 
+   la República del Perú en 1962, pero las elecciones fueron anuladas. Su legado 
+   incluye la creación del Instituto Superior Tecnológico Público Manuel Seoane Corrales, que busca
+   formar profesionales técnicos en la región de San Juan de Lurigancho.
+   </p>
+
+   <img src="img/manuel seoane corrales.jpg">
+   <img src="img/IESTP SEOANE.png"> 
+                                
+</body>
+</html>
